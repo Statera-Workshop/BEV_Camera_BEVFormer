@@ -1,0 +1,17 @@
+{
+ "name": "cam4_bevformer",
+ "group": "P4_CAMBEV",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the constant map",
+ "metric": "val IoU, vehicle area (0.8 m cells)",
+ "value": 0.4508,
+ "chance": 0.0435,
+ "first10_loss": 1.01751,
+ "last10_loss": 0.13439,
+ "gpu_h": 0.063,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 11:43",
+ "notes": "BEVFormer (Li et al. 2022): bird's-eye-view queries read image features at projected reference heights with learned offsets (deformable attention). Workshop: one camera, one time step (no temporal attention); with the image of another frame 0.0155; 10000 steps, batch 8; peak VRAM 2.0 GiB; seed 777"
+}
